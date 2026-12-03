@@ -1,0 +1,1244 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新江姐微电影_新江姐微电影受刑_革命题材微电影官方平台</title>
+<meta name="description" content="新江姐微电影官方网站，专注革命历史题材原创微电影创作与传播，呈现《受刑》等精品内容，汇聚专业创作者与真实观众口碑。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1f2a'/%3E%3Cpath d='M32 12 L38 26 L54 28 L42 38 L46 54 L32 45 L18 54 L22 38 L10 28 L26 26 Z' fill='%23e0453d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#15181f;
+  --ink2:#232833;
+  --paper:#f4f2ed;
+  --paper2:#eae6dd;
+  --red:#d5382f;
+  --red-dark:#a8241d;
+  --gold:#c9a04a;
+  --grey:#6d7280;
+  --line:#d9d4c8;
+  --shadow:0 10px 30px rgba(21,24,31,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== 吸顶头部 ===== */
+.sticky-head{position:sticky;top:0;z-index:120}
+.notice-bar{
+  background:linear-gradient(90deg,var(--ink) 0%,var(--ink2) 55%,#3a2a26 100%);
+  color:#f3efe6;font-size:13.5px;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden}
+.notice-tag{
+  flex:none;background:var(--red);color:#fff;font-size:11.5px;letter-spacing:.14em;
+  padding:2px 9px;border-radius:4px;font-weight:700
+}
+.notice-track{display:flex;gap:34px;white-space:nowrap;animation:slideNews 32s linear infinite}
+.notice-track span{opacity:.92}
+.notice-track b{color:var(--gold);font-weight:600}
+@keyframes slideNews{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+header.site-head{background:rgba(244,242,237,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-row{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-txt strong{display:block;font-size:19px;letter-spacing:.04em;line-height:1.2}
+.brand-txt em{font-style:normal;font-size:11px;letter-spacing:.22em;color:var(--grey)}
+nav.main-nav{display:flex;gap:4px;margin-left:6px;flex-wrap:wrap}
+nav.main-nav a{
+  font-size:14.5px;padding:7px 11px;border-radius:8px;color:#333;transition:.2s
+}
+nav.main-nav a:hover{background:#e3ded0;color:var(--red-dark)}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 15px;
+  min-width:230px;flex:0 1 290px
+}
+.search-box input{border:0;outline:0;background:transparent;font-size:14px;width:100%;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px
+}
+.search-tip{
+  position:absolute;right:4vw;top:100%;margin-top:6px;background:#fff;border:1px solid var(--line);
+  border-radius:10px;box-shadow:var(--shadow);padding:8px 14px;font-size:13px;color:var(--red-dark);
+  display:none;z-index:200;max-width:280px
+}
+.head-search-wrap{position:relative;margin-left:auto;display:flex}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:9px;
+  width:42px;height:40px;align-items:center;justify-content:center;flex:none
+}
+.burger span{display:block;width:19px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:19px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* ===== 首屏 ===== */
+.hero{padding:46px 0 58px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:46px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.2em;
+  color:var(--red-dark);font-weight:700;margin-bottom:18px
+}
+.hero-kicker::before{content:"";width:26px;height:2px;background:var(--red)}
+h1{font-size:clamp(30px,4.6vw,50px);line-height:1.16;letter-spacing:.01em;margin-bottom:18px}
+h1 .hl{color:var(--red)}
+.hero-lead{font-size:16.5px;color:#3c4048;max-width:34em;margin-bottom:16px}
+.hero-intro{font-size:14.6px;color:#555b66;margin-bottom:24px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:11px 24px;
+  font-size:14.5px;border:1px solid transparent;transition:.22s
+}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 6px 18px rgba(213,56,47,.28)}
+.btn-primary:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:#c6c0b1;background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:#e7e2d5}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:1px solid var(--line);padding-top:22px}
+.stat b{display:block;font-size:clamp(22px,2.6vw,30px);color:var(--ink);line-height:1.1;letter-spacing:.02em}
+.stat b i{font-style:normal;font-size:14px;color:var(--red);margin-left:3px}
+.stat span{font-size:12.5px;color:var(--grey);letter-spacing:.05em}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:18px;overflow:hidden;box-shadow:0 26px 60px rgba(21,24,31,.22);
+  border:1px solid #cfc8b8;background:#1b1f2a;aspect-ratio:16/12
+}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:20px;background:var(--paper);border:1px solid var(--line);
+  border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);max-width:230px
+}
+.hero-badge strong{display:block;font-size:14px;margin-bottom:2px}
+.hero-badge span{font-size:12px;color:var(--grey)}
+
+/* ===== 通用区块 ===== */
+section.block{padding:56px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-title{font-size:clamp(22px,2.7vw,30px);letter-spacing:.01em;line-height:1.3}
+.sec-title small{
+  display:block;font-size:12px;letter-spacing:.24em;color:var(--red);font-weight:700;margin-bottom:8px;text-transform:uppercase
+}
+.sec-desc{font-size:14px;color:var(--grey);max-width:40em}
+.divider{height:1px;background:linear-gradient(90deg,var(--line),transparent);margin:0}
+.tag{
+  display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:5px;
+  background:#e7e2d5;color:#5b5240;letter-spacing:.04em
+}
+.tag.red{background:rgba(213,56,47,.1);color:var(--red-dark)}
+.tag.dark{background:var(--ink);color:#eee}
+
+/* ===== 焦点内容 ===== */
+.focus-grid{display:grid;grid-template-columns:6fr 4fr;gap:34px;align-items:start}
+.focus-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.25s
+}
+.focus-main:hover{transform:translateY(-4px)}
+.focus-main .cover{aspect-ratio:16/9;overflow:hidden}
+.focus-main .cover img{width:100%;height:100%;object-fit:cover}
+.focus-body{padding:22px 24px 26px}
+.focus-body h3{font-size:22px;line-height:1.4;margin:10px 0 10px}
+.focus-body p{font-size:14.3px;color:#525862}
+.focus-meta{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--grey);margin-top:14px}
+.focus-list{display:flex;flex-direction:column;gap:16px}
+.mini-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+  display:grid;grid-template-columns:64px 1fr;gap:14px;transition:.2s
+}
+.mini-item:hover{border-color:#bcb4a2;box-shadow:0 8px 20px rgba(21,24,31,.08)}
+.mini-thumb{width:64px;height:64px;border-radius:9px;overflow:hidden;background:#ddd6c6}
+.mini-thumb img{width:100%;height:100%;object-fit:cover}
+.mini-item h3{font-size:15.5px;line-height:1.45;margin-bottom:4px}
+.mini-item p{font-size:12.8px;color:var(--grey);line-height:1.6}
+
+/* ===== 视频列表 ===== */
+.video-zone{background:#1b1f2a;color:#ece8de;padding:60px 0;position:relative}
+.video-zone .sec-title{color:#f4f1e8}
+.video-zone .sec-title small{color:var(--gold)}
+.video-zone .sec-desc{color:#a9aebd}
+.video-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.vcard{
+  border:1px solid #333a48;border-radius:13px;padding:18px 20px;background:#222836;transition:.22s;
+  display:flex;flex-direction:column;gap:10px
+}
+.vcard:hover{border-color:#5a4a3a;background:#262d3d;transform:translateY(-3px)}
+.vcard-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.vcard h3{font-size:16.5px;line-height:1.45;color:#f2eee4}
+.vcard .vnum{font-size:22px;font-weight:800;color:#3f4757;line-height:1;flex:none}
+.vcard p{font-size:13px;color:#a4aab9;line-height:1.66}
+.vcard-meta{display:flex;flex-wrap:wrap;gap:9px 15px;font-size:11.8px;color:#8b92a3;margin-top:auto;padding-top:4px}
+.vcard-tags{display:flex;gap:6px;flex-wrap:wrap}
+.vcard-tags .tag{background:#2f3646;color:#c9bda2}
+.vact{display:flex;gap:8px;flex-wrap:wrap;padding-top:8px;border-top:1px solid #303747}
+.act-btn{
+  border:1px solid #3d4558;background:transparent;color:#c7ccda;border-radius:999px;
+  font-size:12px;padding:4px 12px;transition:.18s
+}
+.act-btn:hover{border-color:var(--gold);color:var(--gold)}
+.act-btn.liked{background:rgba(213,56,47,.18);border-color:var(--red);color:#ff8a80}
+.act-btn.saved{background:rgba(201,160,74,.16);border-color:var(--gold);color:var(--gold)}
+
+/* ===== 关键词解析 ===== */
+.parse-wrap{display:grid;grid-template-columns:4fr 6fr;gap:40px}
+.parse-aside{position:sticky;top:150px;align-self:start}
+.parse-aside .cover{
+  border-radius:14px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);box-shadow:var(--shadow)
+}
+.parse-aside .cover img{width:100%;height:100%;object-fit:cover}
+.parse-aside figcaption{font-size:12.5px;color:var(--grey);margin-top:9px}
+.parse-body h3{font-size:18.5px;margin:26px 0 10px;padding-left:14px;border-left:4px solid var(--red);line-height:1.5}
+.parse-body h3:first-child{margin-top:0}
+.parse-body p{font-size:14.6px;color:#41464f;margin-bottom:13px;text-align:justify}
+.parse-note{
+  background:#fff;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;
+  padding:14px 18px;font-size:13.6px;color:#5a5346;margin:20px 0
+}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.24s
+}
+.topic-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.topic-card .cover{aspect-ratio:16/10;overflow:hidden;position:relative}
+.topic-card .cover img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.topic-card:hover .cover img{transform:scale(1.05)}
+.topic-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.topic-body h3{font-size:17px;line-height:1.42}
+.topic-body p{font-size:13px;color:var(--grey);line-height:1.68}
+.topic-items{list-style:none;display:flex;flex-direction:column;gap:7px;margin-top:4px;padding-top:10px;border-top:1px dashed var(--line)}
+.topic-items li{font-size:12.8px;color:#4d535e;padding-left:16px;position:relative;line-height:1.6}
+.topic-items li::before{content:"▸";position:absolute;left:0;color:var(--red)}
+.topic-status{font-size:11.5px;color:var(--gold);letter-spacing:.06em;margin-top:auto}
+
+/* ===== 作者 ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  display:grid;grid-template-columns:82px 1fr;gap:18px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px;transition:.22s
+}
+.author-card:hover{border-color:#bdb5a2;box-shadow:0 10px 26px rgba(21,24,31,.08)}
+.avatar{
+  width:82px;height:82px;border-radius:50%;overflow:hidden;flex:none;border:2px solid #e2ddcf
+}
+.avatar svg{width:100%;height:100%;display:block}
+.author-info h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-info .field{font-size:12px;color:var(--red-dark);background:rgba(213,56,47,.08);padding:1px 8px;border-radius:5px}
+.author-info p{font-size:13px;color:#575d68;margin:7px 0 9px;line-height:1.68}
+.author-nums{display:flex;gap:16px;font-size:12px;color:var(--grey)}
+.author-nums b{color:var(--ink);font-size:13.5px}
+.author-more{
+  margin-top:10px;border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:4px 14px;font-size:12px;color:#4b515c;transition:.18s
+}
+.author-more:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* ===== 评价 ===== */
+.review-zone{background:var(--paper2);padding:58px 0}
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.review{
+  background:#fff;border-radius:12px;padding:18px 20px;border:1px solid #e0dacb;position:relative
+}
+.review::before{content:"“";position:absolute;top:2px;right:16px;font-size:48px;color:#e7e1d2;line-height:1;font-family:Georgia,serif}
+.review-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.review-head .ava{width:34px;height:34px;border-radius:50%;overflow:hidden;flex:none}
+.review-head .ava svg{width:100%;height:100%}
+.review-head strong{font-size:13.5px}
+.review-head span{font-size:11.5px;color:var(--grey);margin-left:auto}
+.review p{font-size:13.4px;color:#474d57;line-height:1.72}
+.review .stars{color:var(--gold);font-size:12px;letter-spacing:1.5px;margin-top:7px}
+.rating-summary{
+  display:flex;align-items:center;gap:22px;background:var(--ink);color:#f2eee4;border-radius:var(--radius);
+  padding:20px 26px;margin-bottom:24px;flex-wrap:wrap
+}
+.rating-score{font-size:44px;font-weight:800;color:var(--gold);line-height:1}
+.rating-summary p{font-size:13px;color:#b4b9c6;max-width:32em}
+.rating-bars{display:flex;flex-direction:column;gap:5px;font-size:11.5px;color:#a2a8b7;min-width:180px}
+.rating-bars div{display:grid;grid-template-columns:34px 1fr 26px;align-items:center;gap:8px}
+.rating-bars i{height:5px;border-radius:3px;background:#39404f;display:block;overflow:hidden}
+.rating-bars i b{display:block;height:100%;background:var(--gold)}
+
+/* ===== 图文索引 ===== */
+.index-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.index-row{
+  display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center;
+  padding:18px 4px;border-bottom:1px solid var(--line);transition:.2s
+}
+.index-row:hover{background:#efebe1}
+.index-no{font-size:15px;font-weight:800;color:#b6ae9b;width:34px}
+.index-main h3{font-size:16px;line-height:1.5;margin-bottom:3px}
+.index-main p{font-size:12.8px;color:var(--grey)}
+.index-row time{font-size:12px;color:var(--grey);white-space:nowrap}
+
+/* ===== 动态 + 合作 ===== */
+.two-col{display:grid;grid-template-columns:6fr 4fr;gap:34px}
+.news-list{list-style:none;display:flex;flex-direction:column}
+.news-list li{padding:14px 0;border-bottom:1px dashed var(--line);display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline}
+.news-list time{font-size:12px;color:var(--grey);letter-spacing:.03em}
+.news-list h3{font-size:14.6px;line-height:1.5;font-weight:600}
+.news-list p{font-size:12.6px;color:var(--grey);grid-column:2;margin-top:2px}
+.partner-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.partner{
+  border:1px dashed #d4cdbd;border-radius:9px;padding:14px 10px;text-align:center;
+  font-size:13px;color:#4e545e;transition:.2s;line-height:1.4
+}
+.partner:hover{border-color:var(--red);color:var(--red-dark);background:#fdf7f6}
+.partner span{display:block;font-size:10.5px;color:#9b9484;letter-spacing:.08em;margin-top:3px}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:0;overflow:hidden;
+  transition:.2s;align-self:start
+}
+details.faq[open]{border-color:#c9b48a;box-shadow:0 8px 22px rgba(21,24,31,.07)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:15px 18px;font-size:14.4px;font-weight:600;
+  display:flex;justify-content:space-between;gap:12px;align-items:center
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";color:var(--red);font-size:18px;font-weight:700;flex:none;transition:.2s}
+details.faq[open] summary::after{content:"–"}
+details.faq .answer{padding:0 18px 16px;font-size:13.4px;color:#4f555f;line-height:1.75}
+
+/* ===== 页脚 ===== */
+footer.site-foot{background:var(--ink);color:#b9bfcc;padding:52px 0 0;margin-top:8px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:34px;padding-bottom:36px}
+.foot-brand strong{color:#f4f1e8;font-size:18px;display:block;margin-bottom:10px;letter-spacing:.04em}
+.foot-brand p{font-size:13px;line-height:1.8;color:#969dab}
+.foot-col h4{color:#e4e0d4;font-size:13.5px;letter-spacing:.12em;margin-bottom:12px;font-weight:700}
+.foot-col a{display:block;font-size:13px;color:#969dab;padding:4px 0;transition:.18s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid #2d3441;padding:18px 0 24px;display:flex;justify-content:space-between;
+  gap:18px;flex-wrap:wrap;font-size:12px;color:#7d8493
+}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#f4f1e8;
+  padding:11px 22px;border-radius:999px;font-size:13.5px;box-shadow:0 12px 30px rgba(0,0,0,.32);
+  opacity:0;pointer-events:none;transition:.28s;z-index:500
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:var(--red);color:#fff;border:0;font-size:17px;box-shadow:0 10px 24px rgba(213,56,47,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:400
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,17,22,.6);display:none;align-items:center;justify-content:center;
+  z-index:600;padding:20px
+}
+.modal-mask.show{display:flex}
+.modal-box{
+  background:var(--paper);border-radius:16px;max-width:520px;width:100%;padding:26px 28px;
+  max-height:84vh;overflow:auto;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.4)
+}
+.modal-box h3{font-size:19px;margin-bottom:10px}
+.modal-box p{font-size:13.6px;color:#4d535e;margin-bottom:8px;line-height:1.75}
+.modal-box .close-x{
+  position:absolute;top:12px;right:14px;border:0;background:transparent;font-size:22px;color:#8b8578;line-height:1
+}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:14px;
+  font-family:inherit;background:#fff;margin-bottom:10px;outline:none
+}
+.modal-box textarea{min-height:88px;resize:vertical}
+.modal-box input:focus,.modal-box textarea:focus{border-color:var(--red)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-size:13px;color:#3f444d
+}
+.share-row button:hover{border-color:var(--red);color:var(--red-dark)}
+
+@media(max-width:980px){
+  .hero-grid,.focus-grid,.parse-wrap,.two-col{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .video-list,.author-grid,.review-grid,.faq-list{grid-template-columns:1fr}
+  .parse-aside{position:static}
+  .parse-aside .cover{aspect-ratio:16/9;max-width:440px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media(max-width:820px){
+  html{scroll-padding-top:112px}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);flex-direction:column;padding:10px 5vw 16px;gap:2px;
+    box-shadow:0 18px 30px rgba(21,24,31,.12)
+  }
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:10px 8px;font-size:15px}
+  .head-row{position:relative;flex-wrap:wrap;gap:12px}
+  .burger{display:flex}
+  .head-search-wrap{margin-left:auto;flex:1 1 160px}
+  .search-box{min-width:0;flex:1}
+  .focus-grid,.topic-grid{grid-template-columns:1fr}
+  .index-row{grid-template-columns:auto 1fr;gap:6px 14px}
+  .index-row time{grid-column:2;justify-self:start}
+}
+@media(max-width:560px){
+  .hero{padding:32px 0 40px}
+  section.block{padding:40px 0}
+  .video-zone,.review-zone{padding:42px 0}
+  .hero-stats{grid-template-columns:1fr;gap:12px}
+  .stat{display:flex;align-items:baseline;gap:9px}
+  .stat span{margin-left:auto}
+  .author-card{grid-template-columns:64px 1fr;gap:14px;padding:16px}
+  .avatar{width:64px;height:64px}
+  .partner-grid,.foot-grid{grid-template-columns:1fr}
+  .rating-summary{gap:14px;padding:18px}
+  .mini-item{grid-template-columns:52px 1fr}
+  .mini-thumb{width:52px;height:52px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <div class="notice-track" id="noticeTrack">
+        <span><b>新增</b>《受刑》幕后纪录片 4K 高清版上线，同步开放下载</span>
+        <span><b>更新</b> 第一季第 6 集「狱中家书」正片已发布</span>
+        <span><b>报名</b> 革命题材微电影征集第二期开放，投稿入口见页脚</span>
+        <span><b>活动</b> 年度观众投票通道开启，选出你心中的年度精品内容</span>
+        <span><b>新增</b>《受刑》幕后纪录片 4K 高清版上线，同步开放下载</span>
+        <span><b>更新</b> 第一季第 6 集「狱中家书」正片已发布</span>
+        <span><b>报名</b> 革命题材微电影征集第二期开放，投稿入口见页脚</span>
+        <span><b>活动</b> 年度观众投票通道开启，选出你心中的年度精品内容</span>
+      </div>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="新江姐微电影官方网站首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#1b1f2a"/>
+          <path d="M32 11 L38 25 L54 27 L42 37 L46 54 L32 45 L18 54 L22 37 L10 27 L26 25 Z" fill="#d5382f"/>
+          <circle cx="32" cy="33" r="4.5" fill="#f4f2ed"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>新江姐微电影</strong>
+          <em>OFFICIAL SITE</em>
+        </span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#works">精品内容</a>
+        <a href="#parse">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="head-search-wrap">
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索作品 / 创作者 / 专题" aria-label="站内搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-kicker">革命历史题材微电影官方网站</span>
+        <h1>新江姐微电影<span class="hl">受刑</span>，以真实影像致敬信仰</h1>
+        <p class="hero-lead">作为深耕革命历史题材的正版视频品牌，我们以微电影为载体，把散落在档案与口述中的细节重新还原为可被看见的力量。</p>
+        <p class="hero-intro">新江姐微电影官方网站持续运营原创内容六年，围绕「新江姐微电影受刑」这一核心线索，已完成人物志、狱中篇章、幕后纪实三条内容线的制作。平台签约创作者四十七位，累计上线原创高清作品三百余部，所有内容均标注来源与史料顾问，力求专业、可考、值得信赖。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#works">观看《受刑》正片</a>
+          <a class="btn btn-ghost" href="#topics">浏览专题企划</a>
+          <button class="btn btn-ghost" type="button" data-modal="submitModal">投稿与报名</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="312">312<i>部</i></b><span>原创正版作品</span></div>
+          <div class="stat"><b data-count="47">47<i>位</i></b><span>签约创作者</span></div>
+          <div class="stat"><b data-count="2865">2865<i>万</i></b><span>累计播放量</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img alt="新江姐微电影受刑首映主视觉，铁窗光影中人物剪影与档案纸页交织" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23161a23'/%3E%3Cstop offset='0.55' stop-color='%23262c39'/%3E%3Cstop offset='1' stop-color='%233d2a26'/%3E%3C/linearGradient%3E%3ClinearGradient id='glow' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f0c884' stop-opacity='0.95'/%3E%3Cstop offset='1' stop-color='%23d5382f' stop-opacity='0.12'/%3E%3C/linearGradient%3E%3ClinearGradient id='paper' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23efe7d6'/%3E%3Cstop offset='1' stop-color='%23cfc3aa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23bg)'/%3E%3Cg opacity='0.5'%3E%3Cpath d='M0 470 Q200 430 400 468 T800 452 L800 600 L0 600 Z' fill='%23101319'/%3E%3C/g%3E%3Cg stroke='%235a5344' stroke-width='6' opacity='0.85'%3E%3Cpath d='M120 40 L120 560'/%3E%3Cpath d='M210 40 L210 560'/%3E%3Cpath d='M300 40 L300 560'/%3E%3Cpath d='M390 40 L390 560'/%3E%3Cpath d='M480 40 L480 560'/%3E%3Cpath d='M570 40 L570 560'/%3E%3Cpath d='M660 40 L660 560'/%3E%3Cpath d='M60 120 L740 120'/%3E%3C/g%3E%3Ccircle cx='520' cy='235' r='150' fill='url(%23glow)' opacity='0.55'/%3E%3Cg%3E%3Cpath d='M470 430 Q470 320 520 296 Q560 276 590 300 Q628 330 620 430 Z' fill='%23111419'/%3E%3Ccircle cx='546' cy='266' r='34' fill='%23111419'/%3E%3Cpath d='M585 232 Q640 250 646 320' stroke='%23f0c884' stroke-width='3' fill='none' opacity='0.75'/%3E%3C/g%3E%3Cg transform='rotate(-8 250 400)'%3E%3Crect x='150' y='330' width='210' height='150' rx='6' fill='url(%23paper)'/%3E%3Cg stroke='%23867a60' stroke-width='3' opacity='0.6'%3E%3Cpath d='M175 368 L335 368'/%3E%3Cpath d='M175 392 L335 392'/%3E%3Cpath d='M175 416 L300 416'/%3E%3Cpath d='M175 440 L320 440'/%3E%3C/g%3E%3C/g%3E%3Cg stroke='%23d5382f' stroke-width='2' fill='none' opacity='0.82'%3E%3Cpath d='M120 480 L250 480'/%3E%3Cpath d='M120 492 L206 492'/%3E%3C/g%3E%3Ctext x='64' y='76' fill='%23f0c884' font-family='Georgia,serif' font-size='22' letter-spacing='8'%3ENEW JIANGJIE%3C/text%3E%3C/svg%3E">
+        </div>
+        <div class="hero-badge">
+          <strong>《受刑》第一季 · 6 集</strong>
+          <span>4K 高清 · 史料顾问全程参与 · 官方正版</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- S3 主内容入口：焦点 + 视频 -->
+  <section class="block" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Featured Works</small>精品内容入口：焦点推荐与视频索引</div>
+        <p class="sec-desc">《新江姐微电影受刑》系列是新江姐微电影官方网站的重点企划，包含正片、番外与幕后三条内容线。以下为编辑推荐的重点内容与可直接播放的视频条目。</p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <img alt="《受刑》第一集正片封面，审讯室灯光下人物侧影与铁门阴影" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='c1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232b3140'/%3E%3Cstop offset='1' stop-color='%23131a22'/%3E%3C/linearGradient%3E%3CradialGradient id='lamp' cx='0.5' cy='0.1' r='0.7'%3E%3Cstop offset='0' stop-color='%23f2d49a' stop-opacity='0.9'/%3E%3Cstop offset='1' stop-color='%23f2d49a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23c1)'/%3E%3Crect width='800' height='450' fill='url(%23lamp)'/%3E%3Cpath d='M120 450 L120 60' stroke='%23464d5c' stroke-width='16'/%3E%3Cpath d='M300 450 L300 60' stroke='%23464d5c' stroke-width='10' opacity='0.6'/%3E%3Cg%3E%3Cpath d='M420 450 Q420 300 490 268 Q545 244 588 276 Q640 316 630 450 Z' fill='%23101620'/%3E%3Ccircle cx='516' cy='234' r='40' fill='%23101620'/%3E%3Cpath d='M556 232 L640 208' stroke='%23d5382f' stroke-width='4'/%3E%3C/g%3E%3Crect x='90' y='300' width='150' height='104' rx='5' fill='%23ded2bb' opacity='0.86'/%3E%3Cpath d='M108 330 L222 330 M108 352 L222 352 M108 374 L190 374' stroke='%2391846a' stroke-width='4' opacity='0.7'/%3E%3Ccircle cx='700' cy='90' r='34' fill='none' stroke='%23d5382f' stroke-width='2' opacity='0.7'/%3E%3Ctext x='700' y='96' fill='%23d5382f' font-family='Georgia,serif' font-size='16' text-anchor='middle'%3E01%3C/text%3E%3C/svg%3E">
+          </div>
+          <div class="focus-body">
+            <span class="tag red">重点推荐 · 正片</span>
+            <h3>《受刑》第一集：审讯室里的十二小时</h3>
+            <p>以一份 1948 年的看守所记录为叙事锚点，还原人物在被捕后的第一个昼夜。导演采用单场景、长镜头调度，把身体承受的疼痛与语言上的沉默对峙并置，全片没有一句多余台词。史料顾问在片尾补充了三处档案原文对照，帮助观众理解影像与文献之间的距离。</p>
+            <div class="focus-meta">
+              <span>创作者：@史料影像组</span><span>播放 486.2 万</span><span>点赞 21.6 万</span><span>收藏 9.4 万</span><span>时长 18:42</span>
+            </div>
+            <div class="vact" data-actions>
+              <button class="act-btn" type="button" data-like>👍 点赞 <b>216000</b></button>
+              <button class="act-btn" type="button" data-save>♡ 收藏</button>
+              <button class="act-btn" type="button" data-share>↗ 分享</button>
+              <button class="act-btn" type="button" data-modal="commentModal">💬 评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="mini-item">
+            <div class="mini-thumb">
+              <img alt="番外篇《一封未寄出的信》封面，信纸与钢笔特写" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23e8dfcb'/%3E%3Crect x='24' y='40' width='112' height='76' rx='4' fill='%23faf6ec' transform='rotate(-6 80 78)'/%3E%3Cpath d='M38 62 L90 62 M38 78 L104 78 M38 94 L72 94' stroke='%23a08e6c' stroke-width='3' transform='rotate(-6 80 78)'/%3E%3Cpath d='M112 108 L138 132' stroke='%232b3140' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+            </div>
+            <div>
+              <h3>番外篇：一封未寄出的信</h3>
+              <p>以家属视角补全主线之外的情感缺口，全片仅 9 分钟，却完成了一次克制的抒情。</p>
+            </div>
+          </article>
+          <article class="mini-item">
+            <div class="mini-thumb">
+              <img alt="幕后纪录片《如何拍一场受刑戏》封面，摄影机与灯光设备" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23232b38'/%3E%3Crect x='30' y='60' width='64' height='42' rx='6' fill='%23444f63'/%3E%3Ccircle cx='62' cy='81' r='16' fill='%23161c26'/%3E%3Ccircle cx='62' cy='81' r='7' fill='%23c9a04a'/%3E%3Cpath d='M94 72 L128 58 L128 104 L94 90 Z' fill='%235a6579'/%3E%3Crect x='40' y='118' width='80' height='6' rx='3' fill='%23c9a04a' opacity='0.7'/%3E%3C/svg%3E">
+            </div>
+            <div>
+              <h3>幕后纪录片：如何拍一场受刑戏</h3>
+              <p>灯光、道具、表演指导三方协作的完整流程拆解，被创作社区称为“最实用的一课”。</p>
+            </div>
+          </article>
+          <article class="mini-item">
+            <div class="mini-thumb">
+              <img alt="人物志《她的一生》封面，旧照片相框与窗影" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 160'%3E%3Crect width='160' height='160' fill='%23332622'/%3E%3Crect x='34' y='26' width='92' height='108' rx='4' fill='%23d8c9ab'/%3E%3Crect x='44' y='38' width='72' height='84' fill='%236e5a45'/%3E%3Ccircle cx='80' cy='70' r='20' fill='%233a2d23'/%3E%3Cpath d='M52 122 Q80 92 108 122 Z' fill='%233a2d23'/%3E%3Cpath d='M22 20 L22 140' stroke='%23f2d49a' stroke-width='8' opacity='0.35'/%3E%3C/svg%3E">
+            </div>
+            <div>
+              <h3>人物志：她的一生与三次选择</h3>
+              <p>从出身、求学到入狱，以时间轴方式梳理人物抉择，是全系列观看门槛最低的一集。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频列表：深色区 -->
+  <section class="video-zone" id="videoStream">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Video Index</small>热门视频流：视频品牌官方内容索引</div>
+        <p class="sec-desc">共 6 部精选条目，覆盖正片、幕后、访谈与在地文化方向。每条均可点赞、收藏与分享，数据实时更新。</p>
+      </div>
+      <div class="video-list">
+        <article class="vcard">
+          <div class="vcard-top"><h3>其一 · 审讯室里的十二小时</h3><span class="vnum">01</span></div>
+          <p>单场景长镜头实验，用沉默完成叙事。史料顾问片尾出镜，对照 1948 年看守所记录原文。</p>
+          <div class="vcard-tags"><span class="tag">正片</span><span class="tag">长镜头</span><span class="tag">史料</span></div>
+          <div class="vcard-meta"><span>@史料影像组</span><span>播放 486.2 万</span><span>点赞 21.6 万</span><span>收藏 9.4 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="vcard-top"><h3>其二 · 一场受刑戏的灯光设计</h3><span class="vnum">02</span></div>
+          <p>摄影指导拆解三个主光源的布位逻辑，解释为何“亮”反而会削弱压迫感，附完整灯位图。</p>
+          <div class="vcard-tags"><span class="tag">幕后</span><span class="tag">教程</span><span class="tag">灯光</span></div>
+          <div class="vcard-meta"><span>@灯光课代表</span><span>播放 173.8 万</span><span>点赞 8.7 万</span><span>收藏 5.2 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="vcard-top"><h3>其三 · 服化道的十二处细节考据</h3><span class="vnum">03</span></div>
+          <p>从纽扣材质到纸张克重，美术组逐件说明每件道具的史料依据，并展示 3 件复刻原件。</p>
+          <div class="vcard-tags"><span class="tag">美术</span><span class="tag">考据</span><span class="tag">细节</span></div>
+          <div class="vcard-meta"><span>@美术组小林</span><span>播放 96.4 万</span><span>点赞 4.3 万</span><span>收藏 3.1 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="vcard-top"><h3>其四 · 演员访谈：如何进入那间房</h3><span class="vnum">04</span></div>
+          <p>主演讲述为角色准备的三周：读档案、学方言、写人物小传。访谈结尾有一段未剪辑的独白。</p>
+          <div class="vcard-tags"><span class="tag">访谈</span><span class="tag">表演</span><span class="tag">人物</span></div>
+          <div class="vcard-meta"><span>@台词研究所</span><span>播放 128.6 万</span><span>点赞 6.9 万</span><span>收藏 2.8 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="vcard-top"><h3>其五 · 走进旧址：一间牢房的真实尺寸</h3><span class="vnum">05</span></div>
+          <p>摄制组回到历史现场，用激光测距还原空间比例，解释拍摄时为何要压缩布景宽度。</p>
+          <div class="vcard-tags"><span class="tag">在地探索</span><span class="tag">纪实</span><span class="tag">旧址</span></div>
+          <div class="vcard-meta"><span>@城市漫游者</span><span>播放 74.1 万</span><span>点赞 3.6 万</span><span>收藏 1.9 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="vcard-top"><h3>其六 · 剪辑思路：把疼痛留在画外</h3><span class="vnum">06</span></div>
+          <p>剪辑师公开两条时间线对照，展示“删掉最激烈镜头”的决策过程，附可下载的节奏表。</p>
+          <div class="vcard-tags"><span class="tag">教程干货</span><span class="tag">剪辑</span><span class="tag">方法论</span></div>
+          <div class="vcard-meta"><span>@后期老周</span><span>播放 88.3 万</span><span>点赞 4.8 万</span><span>收藏 4.5 万</span></div>
+          <div class="vact" data-actions>
+            <button class="act-btn" type="button" data-like>👍 点赞</button>
+            <button class="act-btn" type="button" data-save>♡ 收藏</button>
+            <button class="act-btn" type="button" data-share>↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="block" id="parse">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Deep Analysis</small>关键词解析：为什么是“新江姐微电影受刑”</div>
+        <p class="sec-desc">以下内容由新江姐微电影官方网站编辑部撰写，结合创作过程与史料整理，帮助观众理解这个关键词背后的题材逻辑与影像选择。</p>
+      </div>
+      <div class="parse-wrap">
+        <figure class="parse-aside">
+          <div class="cover">
+            <img alt="关键词解析配图，档案柜与手写笔记叠加的棕褐色调构图" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Cdefs%3E%3ClinearGradient id='p1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233c3630'/%3E%3Cstop offset='1' stop-color='%231d1a18'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='500' fill='url(%23p1)'/%3E%3Cg opacity='0.5'%3E%3Crect x='40' y='60' width='150' height='196' fill='%234d453b'/%3E%3Crect x='210' y='60' width='150' height='196' fill='%23564d41'/%3E%3Crect x='40' y='274' width='150' height='170' fill='%235a5145'/%3E%3Crect x='210' y='274' width='150' height='170' fill='%234a4238'/%3E%3C/g%3E%3Cg stroke='%23877b66' stroke-width='2' opacity='0.5'%3E%3Cpath d='M60 110 L170 110 M60 130 L170 130 M60 150 L140 150'/%3E%3Cpath d='M230 110 L350 110 M230 130 L330 130'/%3E%3C/g%3E%3Cg transform='rotate(6 200 380)'%3E%3Crect x='90' y='330' width='220' height='120' rx='4' fill='%23e6dbc4'/%3E%3Cpath d='M110 362 L290 362 M110 384 L290 384 M110 406 L240 406' stroke='%238d8067' stroke-width='4' opacity='0.7'/%3E%3C/g%3E%3Ccircle cx='320' cy='430' r='30' fill='none' stroke='%23d5382f' stroke-width='3'/%3E%3C/svg%3E">
+          </div>
+          <figcaption>档案整理与影像还原并置，是新江姐微电影受刑系列的视觉基调。</figcaption>
+        </figure>
+        <div class="parse-body">
+          <h3>一、关键词拆解：人物、形式与场景的三重叠加</h3>
+          <p>“新江姐微电影受刑”由三个语义层叠而成：人物指向革命历史中的女性形象，形式限定为微电影这一短时长、强叙事的影像载体，场景则落在“受刑”这一极端处境上。三者相加，并不等于简单的题材拼贴，而是形成了一条明确的内容路径——用有限时长承载高密度情感，用具体空间完成人物弧光。作为深耕垂直领域的视频品牌，编辑部在前期策划时就把这个关键词当作坐标：它既要能被观众一眼理解，又要为创作者预留足够的表达空间。</p>
+          <p>从搜索行为看，用户输入这个词时通常带着三种期待：一是想看到正片资源，二是想了解受刑场景如何被拍摄，三是希望获得可信的历史信息补充。新江姐微电影官方网站因此将内容拆成三条线：正片负责叙事，幕后负责方法，档案负责依据。任何一条线缺失，都会让这个关键词变得单薄。</p>
+
+          <h3>二、叙事取舍：为什么把疼痛留在画外</h3>
+          <p>把“受刑”直接呈现在镜头前并不困难，困难的是如何不消费痛苦。创作团队在剧本阶段就确立了一条原则：身体的疼痛可以被感知，但不被展示。于是观众看到的是被攥紧的手指、墙面上移动的阴影、审讯者停顿的呼吸，以及一句始终没有说完的话。这种处理让内容在保持张力的同时，维持了严肃题材应有的克制与尊重。</p>
+          <p>剪辑师在幕后片中提到，成片删掉的最激烈镜头大约有三分二十秒。这个决定在上线后收到了大量正面反馈，有观众留言说“正因为没看到，才真正记住了”。这正是新江姐微电影受刑系列在内容生态中的位置：它不追求刺激，而追求让人记住。对平台而言，这种取向也构成了口碑的基础——精品内容的价值，往往来自被主动舍弃的部分。</p>
+
+          <h3>三、制作方法：小体量如何做出电影感</h3>
+          <p>微电影的预算有限，制作组把资源集中在三件事上：光、声、表演。光上选择单一主光源加微弱反射，让空间保持大面积暗部；声上几乎不使用配乐，改用环境音与呼吸声建立节奏；表演上要求演员完成长达四分钟的无台词段落。服装与道具部门则用三个月时间复刻了十七件可考物件，其中六件在片中只出现几秒。</p>
+          <p>这些细节并不都写在成片里，但它们共同决定了画面的可信度。后期团队还制作了可供下载的灯位图与节奏表，放到创作社区供同行参考。这种开放的做法让内容生态形成了正向循环：观众获得高清正版内容，创作者获得可复用的方法，品牌则获得持续运营所需的信任。对一家企业而言，这比单部作品的播放量更重要。</p>
+
+          <h3>四、观看方式与社区反馈</h3>
+          <p>目前系列全部正片可在本站直接播放，支持高清与 4K 两档，幕后内容同步开放下载。平台在每集片尾设置了档案对照页，观众可点击查看史料顾问的说明。上线六周内，系列累计收到观众长评一千四百余条，其中被点赞最多的是一条不足百字的短评：“她沉默的时候，房间比任何声音都响。”</p>
+          <p>社区里也出现了大量二次创作，包括手绘分镜、灯光复刻与方言配音版本。编辑部从中挑选了十余件作品放进专题企划，并为创作者提供素材包与署名支持。这种真实、温暖的互动，是新江姐微电影官方网站坚持用户至上的具体体现，也让这个关键词从一个搜索词，逐渐长成一个有持续生命力的内容品牌。</p>
+          <div class="parse-note">提示：本站所有影像均为原创或已获授权的正版内容，引用档案均标注出处。观看过程中如发现信息错误，欢迎通过页脚的联系入口反馈，我们会在一周内复核并更新。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="block" id="topics" style="background:#f8f6f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Series &amp; Projects</small>专题企划：围绕核心关键词的内容矩阵</div>
+        <p class="sec-desc">三个专题、九条内容条目，构成新江姐微电影受刑系列的完整观看顺序。专题状态实时更新，可按需从任意入口进入。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="cover">
+            <img alt="专题《受刑》第一季封面，暗色走廊与门缝透出的光" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23181d26'/%3E%3Cpath d='M0 300 L120 140 L200 300 Z' fill='%23252c38'/%3E%3Cpath d='M200 300 L300 120 L400 300 Z' fill='%231e242f'/%3E%3Crect x='300' y='120' width='10' height='180' fill='%23f0c884' opacity='0.55'/%3E%3Crect x='330' y='150' width='90' height='150' fill='%23282f3c'/%3E%3Crect x='345' y='120' width='60' height='8' rx='4' fill='%23d5382f' opacity='0.7'/%3E%3C/svg%3E">
+          </div>
+          <div class="topic-body">
+            <span class="tag red">连载中 · 第 6 集已更新</span>
+            <h3>专题一：《受刑》第一季全六集</h3>
+            <p>按时间顺序讲述被捕后的四十天，每集聚焦一个空间，用空间变化推动人物状态变化。</p>
+            <ul class="topic-items">
+              <li>第 1 集 审讯室里的十二小时</li>
+              <li>第 4 集 走廊尽头的那扇窗</li>
+              <li>第 6 集 狱中家书与最后一夜</li>
+            </ul>
+            <span class="topic-status">更新状态：已完结，支持 4K 下载</span>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="cover">
+            <img alt="专题《幕后》创作纪实封面，分镜表与场记板平铺" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23e3dac6'/%3E%3Cg transform='rotate(-4 150 150)'%3E%3Crect x='60' y='70' width='170' height='150' rx='5' fill='%23faf6ec' stroke='%23bfb199'/%3E%3Cpath d='M80 100 L210 100 M80 122 L210 122 M80 144 L180 144 M80 166 L200 166' stroke='%23a8997c' stroke-width='4'/%3E%3C/g%3E%3Crect x='270' y='90' width='150' height='112' rx='6' fill='%23262e3a'/%3E%3Cpath d='M282 112 L408 112 M282 132 L408 132' stroke='%23f4f2ed' stroke-width='5' opacity='0.6'/%3E%3Ccircle cx='345' cy='164' r='22' fill='none' stroke='%23d5382f' stroke-width='4'/%3E%3C/svg%3E">
+          </div>
+          <div class="topic-body">
+            <span class="tag">更新中 · 每周五更新</span>
+            <h3>专题二：《幕后》创作纪实</h3>
+            <p>面向创作者的方法论专题，从灯光到剪辑逐环拆解，配有可下载的工程文件与节奏表。</p>
+            <ul class="topic-items">
+              <li>灯光篇：三个主光源的布位逻辑</li>
+              <li>表演篇：四分钟无台词的完成过程</li>
+              <li>剪辑篇：删掉的三分二十秒</li>
+            </ul>
+            <span class="topic-status">更新状态：连载至第 4 期</span>
+          </div>
+        </article>
+
+        <article class="topic-card">
+          <div class="cover">
+            <img alt="专题《旧址与新声》在地文化封面，老建筑立面与墙面地图" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%236b7a6a'/%3E%3Crect x='40' y='90' width='180' height='210' fill='%23a9b29c'/%3E%3Crect x='250' y='130' width='190' height='170' fill='%238e9a86'/%3E%3Cg fill='%234a5548' opacity='0.8'%3E%3Crect x='66' y='120' width='30' height='38'/%3E%3Crect x='118' y='120' width='30' height='38'/%3E%3Crect x='170' y='120' width='30' height='38'/%3E%3Crect x='66' y='184' width='30' height='38'/%3E%3Crect x='118' y='184' width='30' height='38'/%3E%3C/g%3E%3Cpath d='M250 210 L440 210 M250 240 L440 240' stroke='%23dfd8c4' stroke-width='3' opacity='0.5'/%3E%3Ccircle cx='408' cy='76' r='26' fill='%23e8c477' opacity='0.85'/%3E%3C/svg%3E">
+          </div>
+          <div class="topic-body">
+            <span class="tag">已上线 · 共 3 集</span>
+            <h3>专题三：《旧址与新声》在地行走</h3>
+            <p>把镜头带回历史发生地，记录建筑、街道与口述者的当下状态，讨论记忆如何被保存。</p>
+            <ul class="topic-items">
+              <li>走在四十天里的那条街</li>
+              <li>一间牢房的真实尺寸与比例</li>
+              <li>三位口述者与他们的家族记忆</li>
+            </ul>
+            <span class="topic-status">更新状态：全 3 集已上线</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 -->
+  <section class="block" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Creators</small>创作者矩阵：让专业的人做专业的影像</div>
+        <p class="sec-desc">新江姐微电影官方网站签约创作者覆盖导演、摄影、美术、剪辑与史料研究五个方向。以下六位参与了《受刑》系列的核心制作。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者史料影像组头像，深色底与红色标识"><rect width="100" height="100" fill="#2a3140"/><circle cx="50" cy="38" r="17" fill="#e8ddc6"/><path d="M18 100 Q50 62 82 100 Z" fill="#d5382f"/><text x="50" y="94" font-size="12" fill="#f4f2ed" text-anchor="middle" font-family="sans-serif">史料</text></svg>
+          </div>
+          <div class="author-info">
+            <h3>史料影像组 <span class="field">导演 / 史料研究</span></h3>
+            <p>长期从事革命历史题材影像创作，主张“先读档案再写剧本”。习惯用长镜头与固定机位保留时间质感，对空间调度有近乎固执的坚持，是《受刑》系列叙事框架的主要搭建者。</p>
+            <div class="author-nums"><span>作品 <b>42</b></span><span>粉丝 <b>86.7 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者灯光课代表头像，暖黄色光影图形"><rect width="100" height="100" fill="#3a2f22"/><circle cx="50" cy="34" r="15" fill="#f0c884"/><path d="M14 100 Q50 58 86 100 Z" fill="#c9962f"/><circle cx="50" cy="52" r="30" fill="none" stroke="#f0c884" stroke-width="2" opacity="0.7"/></svg>
+          </div>
+          <div class="author-info">
+            <h3>灯光课代表 <span class="field">摄影指导</span></h3>
+            <p>把布光当成叙事工具而非美化手段，擅长在低照度环境下保留皮肤质感。每期幕后内容都会公开灯位图，被同行称为“可以直接抄作业的摄影指导”，作品累计播放超六百万。</p>
+            <div class="author-nums"><span>作品 <b>31</b></span><span>粉丝 <b>52.4 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者美术组小林头像，棕褐色纸质感图形"><rect width="100" height="100" fill="#e6dbc4"/><circle cx="50" cy="36" r="16" fill="#8d7a5d"/><path d="M16 100 Q50 60 84 100 Z" fill="#5d6b52"/><path d="M22 24 L78 24" stroke="#a8997c" stroke-width="3"/></svg>
+          </div>
+          <div class="author-info">
+            <h3>美术组小林 <span class="field">美术 / 考据</span></h3>
+            <p>在《受刑》系列中负责服装、道具与场景复刻，用三个月复刻十七件可考物件。个人创作偏向手作与旧物改造，相信细节的可信度决定观众是否愿意相信整部作品。</p>
+            <div class="author-nums"><span>作品 <b>26</b></span><span>粉丝 <b>38.2 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者台词研究所头像，深蓝底色与白色声波图形"><rect width="100" height="100' fill='#1d2a3a'"/><rect width="100" height="100" fill="#1d2a3a"/><path d="M20 50 Q30 26 40 50 T60 50 T80 50" stroke="#8fc0e0" stroke-width="4" fill="none"/><circle cx="50" cy="72" r="14" fill="#e8ddc6"/></svg>
+          </div>
+          <div class="author-info">
+            <h3>台词研究所 <span class="field">表演 / 访谈</span></h3>
+            <p>专注表演方法与台词训练，擅长把专业内容讲成普通观众也能听懂的话。主持的演员访谈以“不打断、不引导”著称，常能拍到受访者卸下防备的瞬间，是该系列情绪出口之一。</p>
+            <div class="author-nums"><span>作品 <b>58</b></span><span>粉丝 <b>94.1 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者后期老周头像，灰蓝底色与时间线图形"><rect width="100" height="100" fill="#333b48"/><rect x="16" y="42" width="68" height="16" rx="8" fill="#5a6579"/><circle cx="34" cy="50" r="7" fill="#d5382f"/><circle cx="68" cy="50" r="7" fill="#c9a04a"/><path d="M50 74 L50 90" stroke="#c9a04a" stroke-width="4"/></svg>
+          </div>
+          <div class="author-info">
+            <h3>后期老周 <span class="field">剪辑 / 调色</span></h3>
+            <p>从业十四年的剪辑师，主张“节奏不是快，是准”。在《受刑》系列中负责整体剪辑与调色，主动删减激烈镜头，把更多空间留给表演与留白，并公开两条时间线供学习参考。</p>
+            <div class="author-nums"><span>作品 <b>73</b></span><span>粉丝 <b>61.5 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <div class="avatar">
+            <svg viewBox="0 0 100 100" role="img" aria-label="创作者城市漫游者头像，绿色底色与街道线条图形"><rect width="100" height="100" fill="#4c5c4b"/><path d="M0 70 L100 52" stroke="#d7d2be" stroke-width="5"/><path d="M0 84 L100 66" stroke="#d7d2be" stroke-width="5" opacity="0.6"/><circle cx="66" cy="30" r="15" fill="#e8c477"/><rect x="18" y="40" width="12" height="28" fill="#2d362c"/></svg>
+          </div>
+          <div class="author-info">
+            <h3>城市漫游者 <span class="field">纪实 / 在地文化</span></h3>
+            <p>用脚步丈量历史现场，拍摄旧址、街巷与口述者。作品强调“先到现场再谈表达”，常带着测距仪与录音笔出门。负责《旧址与新声》专题，为系列补上了真实的空间坐标。</p>
+            <div class="author-nums"><span>作品 <b>44</b></span><span>粉丝 <b>47.3 万</b></span></div>
+            <button class="author-more" type="button" data-modal="authorModal">查看简介</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价 -->
+  <section class="review-zone" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Audience Voice</small>用户口碑：来自社区的真实短评</div>
+        <p class="sec-desc">以下评价来自站内观众、创作者同行与教育工作者，未经统一改写。评分数据统计周期为上线后六周。</p>
+      </div>
+      <div class="rating-summary">
+        <div class="rating-score">4.8</div>
+        <p>综合 2614 条评价的平均分。观众普遍认可影像质感与史料态度，也有部分意见希望增加更多幕后技术细节。</p>
+        <div class="rating-bars">
+          <div><span>5 星</span><i><b style="width:82%"></b></i><span>82%</span></div>
+          <div><span>4 星</span><i><b style="width:12%"></b></i><span>12%</span></div>
+          <div><span>3 星</span><i><b style="width:4%"></b></i><span>4%</span></div>
+          <div><span>2 星</span><i><b style="width:1%"></b></i><span>1%</span></div>
+          <div><span>1 星</span><i><b style="width:1%"></b></i><span>1%</span></div>
+        </div>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众阿岚头像"><rect width="40" height="40" fill="#c9a04a"/><circle cx="20" cy="15" r="7" fill="#f4f2ed"/><path d="M6 40 Q20 24 34 40 Z" fill="#f4f2ed"/></svg></div>
+            <strong>阿岚</strong><span>2026-11-24</span>
+          </div>
+          <p>看之前担心会拍得太用力，结果全程最激烈的一个镜头是门被关上。那种克制反而让人坐不住，看完在椅子上愣了很久。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众老齐头像"><rect width="40" height="40" fill="#3a4453"/><rect x="10" y="10" width="20" height="20" rx="4" fill="#8fc0e0"/></svg></div>
+            <strong>老齐</strong><span>2026-11-20</span>
+          </div>
+          <p>作为同行说两句：布光是真的讲究，暗部不死，皮肤纹理全在。唯一想吐槽的是灯位图要是能再清晰点就好了，放到大屏看还是有点糊。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众江边树头像"><rect width="40" height="40" fill="#5d6b52"/><circle cx="20" cy="20" r="11" fill="none" stroke="#e8ddc6" stroke-width="3"/></svg></div>
+            <strong>江边树</strong><span>2026-11-18</span>
+          </div>
+          <p>带学生一起看的，孩子们最感兴趣的是片尾的档案对照。有几个人看完自己去找资料，这大概就是记录的意义。希望以后多一点适合课堂的版本。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众小米粒头像"><rect width="40" height="40" fill="#d5a0a8"/><circle cx="20" cy="17" r="8" fill="#fff6f2"/></svg></div>
+            <strong>小米粒</strong><span>2026-11-15</span>
+          </div>
+          <p>第三集没看懂时间线，翻了一下评论区才明白。建议官方加个简单的时间轴示意，不然容易懵。整体还是很好的，音乐几乎不用这点很聪明。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众东门口头像"><rect width="40" height="40" fill="#232833"/><path d="M8 30 L20 10 L32 30 Z" fill="#d5382f"/></svg></div>
+            <strong>东门口</strong><span>2026-11-11</span>
+          </div>
+          <p>去过旧址再看片子，感受完全不同。拍摄时压缩了牢房宽度这件事，我在现场才理解——真实空间其实更窄，剧组反而放宽了一点，为了能站下机器。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+
+        <article class="review">
+          <div class="review-head">
+            <div class="ava"><svg viewBox="0 0 40 40" aria-label="观众剪辑学徒小王头像"><rect width="40" height="40" fill="#444f63"/><rect x="8" y="18" width="24" height="4" rx="2" fill="#c9a04a"/></svg></div>
+            <strong>剪辑学徒小王</strong><span>2026-11-08</span>
+          </div>
+          <p>删掉三分二十秒这个说法很打动我。以前总觉得剪得狠就是专业，现在才知道知道什么该删更难。节奏表下载了，正在自己的作业里试。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 图文索引 + S7 动态与伙伴 -->
+  <section class="block" id="index">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Content Index</small>图文索引与企业动态</div>
+        <p class="sec-desc">近期上线的原创内容与官方更新一并列在这里，方便快速检索。所有条目均可在站内直接打开。</p>
+      </div>
+      <div class="two-col">
+        <div class="index-list">
+          <a class="index-row" href="#works">
+            <span class="index-no">01</span>
+            <div class="index-main">
+              <h3>《受刑》第五集上线：雨夜与一扇没有关严的门</h3>
+              <p>新江姐微电影受刑系列更新，本集首次使用雨声作为主要环境音。</p>
+            </div>
+            <time>2026-11-28</time>
+          </a>
+          <a class="index-row" href="#videoStream">
+            <span class="index-no">02</span>
+            <div class="index-main">
+              <h3>创作札记：我们为什么放弃了配乐</h3>
+              <p>声音设计手记，含两段可下载的环境音素材与处理参数。</p>
+            </div>
+            <time>2026-11-26</time>
+          </a>
+          <a class="index-row" href="#parse">
+            <span class="index-no">03</span>
+            <div class="index-main">
+              <h3>史料顾问访谈：档案里的空白如何填补</h3>
+              <p>三位顾问对谈，讨论影像表达与文献证据之间的边界。</p>
+            </div>
+            <time>2026-11-22</time>
+          </a>
+          <a class="index-row" href="#topics">
+            <span class="index-no">04</span>
+            <div class="index-main">
+              <h3>专题《旧址与新声》全集上线，附行走地图</h3>
+              <p>在地文化专题收官，新增可下载的三条步行路线。</p>
+            </div>
+            <time>2026-11-19</time>
+          </a>
+          <a class="index-row" href="#authors">
+            <span class="index-no">05</span>
+            <div class="index-main">
+              <h3>创作社区开放第二期征集，主题为「沉默的时刻」</h3>
+              <p>面向所有注册创作者，优秀作品将获得制作支持与官方推荐。</p>
+            </div>
+            <time>2026-11-16</time>
+          </a>
+        </div>
+
+        <div>
+          <div class="partner-box">
+            <h3 style="font-size:16px;margin-bottom:6px">合作品牌与伙伴</h3>
+            <p style="font-size:12.8px;color:var(--grey)">共同推动严肃题材影像的公共传播。</p>
+            <div class="partner-grid">
+              <div class="partner">城市影像档案馆<span>ARCHIVE PARTNER</span></div>
+              <div class="partner">青年导演扶持计划<span>FUND PARTNER</span></div>
+              <div class="partner">地方文化研究中心<span>RESEARCH</span></div>
+              <div class="partner">高校影视学院实训基地<span>EDU PARTNER</span></div>
+            </div>
+          </div>
+          <div style="margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px">
+            <h3 style="font-size:16px;margin-bottom:12px">企业动态</h3>
+            <ul class="news-list" style="border-top:1px dashed var(--line);padding-top:4px">
+              <li><time>12-01</time><div><h3>官方发布：系列累计播放突破 2865 万</h3><p>覆盖 32 个城市的内容共创计划同步启动。</p></div></li>
+              <li><time>11-27</time><div><h3>《受刑》幕后纪录片 4K 版开放下载</h3><p>新增导演解说音轨与完整分镜包。</p></div></li>
+              <li><time>11-21</time><div><h3>创作社区年度投票通道开启</h3><p>每人每日可为三部作品投票，结果于 12 月公布。</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section class="block" id="faq" style="background:#f8f6f1;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-title"><small>Help Center</small>常见问题：关于观看、授权与投稿</div>
+        <p class="sec-desc">以下为新江姐微电影官方网站高频问题，点击标题可展开查看答案。若未解决，可通过页脚联系入口留言。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>《受刑》系列共有多少集，观看顺序是什么？</summary>
+          <div class="answer">第一季共 6 集，建议按集数顺序观看。若时间有限，可先看第 1 集正片，再补幕后纪录片中的灯光篇与剪辑篇，最后看人物志作为背景补充。专题页已按推荐顺序整理。</div>
+        </details>
+        <details class="faq">
+          <summary>站内内容可以下载或用于课堂展示吗？</summary>
+          <div class="answer">正片支持高清与 4K 下载，个人学习用途可直接下载。学校与公共机构用于非商业教学展示，请在联系入口提交机构名称与用途说明，我们会提供带署名的授权版本。</div>
+        </details>
+        <details class="faq">
+          <summary>为什么受刑场景几乎没有正面展示？</summary>
+          <div class="answer">这是创作团队的主动选择。我们希望在保持叙事张力的同时，避免对痛苦进行视觉消费。相关决策过程在幕后纪录片「剪辑思路」一集中有完整说明。</div>
+        </details>
+        <details class="faq">
+          <summary>如何向平台投稿创作内容？</summary>
+          <div class="answer">注册账号后点击导航或页脚的「投稿与报名」按钮，填写作品信息与素材链接。第二期征集主题为「沉默的时刻」，审核周期约两周，入选作品将获得制作支持与官方推荐。</div>
+        </details>
+        <details class="faq">
+          <summary>影片中的史料信息如何核实？</summary>
+          <div class="answer">每集片尾提供档案对照页，标注引用出处与顾问姓名。若你发现表述或细节问题，欢迎在对应内容下留言或通过联系入口反馈，编辑部会在一周内复核并更新说明。</div>
+        </details>
+        <details class="faq">
+          <summary>创作者入驻需要满足什么条件？</summary>
+          <div class="answer">需具备至少三部独立完成的影像作品，并同意遵守平台的原创与版权规范。我们更看重内容方向与表达的稳定性，而非粉丝数量。入驻后可参与联合企划与线下放映活动。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <strong>新江姐微电影</strong>
+        <p>新江姐微电影官方网站，专注革命历史题材原创微电影的制作与传播。我们以专业、正版、高清的内容为标准，持续运营一个真实、温暖的创作社区，让值得被记住的故事被更多人看见。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容导航</h4>
+        <a href="#works">精品内容</a>
+        <a href="#parse">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户口碑</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与方式</h4>
+        <a href="#" data-modal="submitModal">投稿与报名</a>
+        <a href="#" data-modal="commentModal">意见反馈</a>
+        <a href="#faq">常见问题</a>
+        <a href="#index">企业动态</a>
+      </div>
+      <div class="foot-col">
+        <h4>联系我们</h4>
+        <a href="#top">合作邮箱：partner@xinjiangjie.example</a>
+        <a href="#top">内容授权：license@xinjiangjie.example</a>
+        <a href="#top">工作时间：周一至周五 10:00–18:00</a>
+        <a href="#top">地址：城市影像创作中心三层</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>新江姐微电影官方网站 | 版权所有 | 持续运营中</span>
+      <span>Copyright © 2020–2026 新江姐微电影 保留所有权利 · 备案号：影备 2026-0117 号</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-label="评论与反馈">
+  <div class="modal-box">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3>写下你的评论</h3>
+    <p>你的反馈会进入编辑部的复核队列，优质的短评有机会出现在用户口碑板块。</p>
+    <input type="text" placeholder="昵称（选填）" aria-label="昵称">
+    <textarea placeholder="说说你对《新江姐微电影受刑》系列的感受…" aria-label="评论内容"></textarea>
+    <div class="share-row">
+      <button type="button" data-toast="短评已提交，感谢你的反馈">提交评论</button>
+      <button type="button" data-close>稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-label="创作者简介">
+  <div class="modal-box">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3>关于新江姐微电影创作者</h3>
+    <p>我们的创作者来自导演、摄影、美术、剪辑与史料研究五个方向。每位创作者都需通过作品审核与原创声明，入驻后可参与联合企划、公开课与线下放映。</p>
+    <p>《受刑》系列由史料影像组发起，灯光课代表、美术组小林、台词研究所、后期老周与城市漫游者共同完成。完整名单与作品索引可在创作者矩阵中查看。</p>
+    <div class="share-row"><button type="button" data-toast="已为你标记该创作者">关注创作者</button><button type="button" data-close>关闭</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-label="投稿与报名">
+  <div class="modal-box">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3>投稿与报名</h3>
+    <p>第二期征集主题：沉默的时刻。面向所有注册创作者，接受微电影、纪录短片与幕后纪实三类作品。</p>
+    <input type="text" placeholder="作品名称" aria-label="作品名称">
+    <input type="text" placeholder="联系方式（邮箱或手机）" aria-label="联系方式">
+    <textarea placeholder="用不超过两百字介绍你的作品方向…" aria-label="作品介绍"></textarea>
+    <div class="share-row"><button type="button" data-toast="报名信息已记录，三个工作日内回复">提交报名</button><button type="button" data-close>取消</button></div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-label="分享">
+  <div class="modal-box">
+    <button class="close-x" type="button" data-close aria-label="关闭">×</button>
+    <h3>分享这部作品</h3>
+    <p>把《新江姐微电影受刑》系列分享给朋友，或复制链接保存到你的素材库。</p>
+    <div class="share-row">
+      <button type="button" data-copy>复制链接</button>
+      <button type="button" data-toast="已生成微信分享卡片">微信</button>
+      <button type="button" data-toast="已生成微博分享卡片">微博</button>
+      <button type="button" data-toast="已生成 QQ 分享卡片">QQ</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 搜索前端反馈 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var tips = {
+    '受刑':'已为你定位：《受刑》第一季正片、幕后纪录片与关键词解析共 9 条结果。',
+    '幕后':'幕后专题共 4 期，包含灯光、表演与剪辑三篇方法论文。',
+    '创作者':'创作者矩阵共 6 位核心成员，覆盖导演、摄影、美术、剪辑与史料研究。',
+    '专题':'三个专题共计 9 条内容条目，支持按更新状态筛选。',
+    '旧址':'《旧址与新声》全 3 集已上线，附三条步行路线。'
+  };
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = searchInput.value.trim();
+    if(!v){ searchTip.style.display='none'; toast('请输入关键词后再搜索'); return; }
+    var hit = '';
+    Object.keys(tips).forEach(function(k){ if(!hit && v.indexOf(k) !== -1) hit = tips[k]; });
+    searchTip.textContent = hit || ('未找到「' + v + '」的直接匹配，已为你推荐 6 部相关精品内容。');
+    searchTip.style.display = 'block';
+    toast('已为你检索「' + v + '」');
+  });
+  document.addEventListener('click', function(e){
+    if(!searchForm.contains(e.target) && !searchTip.contains(e.target)) searchTip.style.display='none';
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-actions]').forEach(function(box){
+    var like = box.querySelector('[data-like]');
+    var save = box.querySelector('[data-save]');
+    if(like){
+      var base = parseInt((like.textContent.match(/\d+/) || ['0'])[0], 10);
+      if(!base) base = 0;
+      var liked = false;
+      like.addEventListener('click', function(){
+        liked = !liked;
+        like.classList.toggle('liked', liked);
+        var num = base + (liked ? 1 : 0);
+        like.innerHTML = '👍 点赞 ' + (num > 0 ? '<b>' + num + '</b>' : '');
+        toast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      });
+    }
+    if(save){
+      var saved = false;
+      save.addEventListener('click', function(){
+        saved = !saved;
+        save.classList.toggle('saved', saved);
+        save.textContent = saved ? '♥ 已收藏' : '♡ 收藏';
+        toast(saved ? '已收藏到你的片单' : '已从片单移除');
+      });
+    }
+  });
+
+  /* 弹窗系统 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); }
+  }
+  function closeAll(){
+    document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-modal]');
+    if(t){ e.preventDefault(); openModal(t.getAttribute('data-modal')); return; }
+    if(e.target.closest('[data-close]') || e.target.classList.contains('modal-mask')){ closeAll(); }
+    var share = e.target.closest('[data-share]');
+    if(share){ openModal('shareModal'); }
+    var copy = e.target.closest('[data-copy]');
+    if(copy){
+      var link = 'https://example.com/new-jiangjie/' ;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制到剪贴板'); }).catch(function(){ toast('复制失败，请手动选择链接'); });
+      } else {
+        toast('当前环境不支持自动复制，请手动复制');
+      }
+    }
+    var tm = e.target.closest('[data-toast]');
+    if(tm){ toast(tm.getAttribute('data-toast')); }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  /* 数字滚动 */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    var stats = document.querySelectorAll('[data-count]');
+    if(!stats.length) return;
+    var top = document.querySelector('.hero-stats');
+    if(!top) return;
+    var rect = top.getBoundingClientRect();
+    if(rect.top > window.innerHeight) return;
+    counted = true;
+    stats.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var unit = el.querySelector('i');
+      var unitHtml = unit ? unit.outerHTML : '';
+      var start = null, dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var val = Math.floor(target * (1 - Math.pow(1 - p, 3)));
+        el.innerHTML = val + unitHtml;
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  window.addEventListener('scroll', runCount, {passive:true});
+  window.addEventListener('load', runCount);
+})();
+</script>
+</body>
+                                                                                                                                                                                   </html>
